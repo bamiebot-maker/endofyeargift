@@ -2,31 +2,45 @@
 <html lang="en">
 <head>
   <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width,initial-scale=1">
-  <title>2026 Spending Wisdom Check</title>
-  <meta name="theme-color" content="#090b14">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101225">
+  <meta name="description" content="A completely unofficial end-of-year spending wisdom audit. No bank data involved.">
+  <title>2026 Spending Wisdom Audit</title>
   <link rel="stylesheet" href="styles.css">
+  <script src="app.js" defer></script>
 </head>
 <body>
-  <main class="shell">
-    <section class="card" id="audit" aria-live="polite">
-      <div class="stamp">OFFICIAL-ISH • 2026</div>
-      <h1>Spending Wisdom Audit</h1>
-      <p class="subtitle">Let’s find out whether your money worked as hard as you did.</p>
+  <main class="page-wrap">
+    <section class="audit-card" aria-labelledby="page-title">
+      <div class="topline"><span class="seal" aria-hidden="true">₦</span><span>THE VERY UNOFFICIAL BUREAU</span></div>
+      <p class="eyebrow">2026 • END-OF-YEAR REVIEW</p>
+      <h1 id="page-title">Spending Wisdom<br><span>Audit</span></h1>
+      <p class="intro">Let’s see whether your money worked as hard as you did.</p>
 
-      <div class="progress-track" role="progressbar" aria-label="Audit progress" aria-valuemin="0" aria-valuemax="100">
-        <div class="progress-bar" id="progress"></div>
+      <div class="audit-area" id="audit-area">
+        <div class="status-row"><span class="live-dot" aria-hidden="true"></span><span id="status" role="status" aria-live="polite">Preparing your very serious audit…</span></div>
+        <div class="progress-track" role="progressbar" aria-label="Audit progress" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" id="progress-track"><div class="progress-fill" id="progress-fill"></div></div>
+        <div class="progress-label"><span>ANALYSIS IN PROGRESS</span><strong id="percent">0%</strong></div>
+        <ul class="audit-log" id="audit-log" aria-live="polite"></ul>
       </div>
-      <div class="progress-meta">
-        <strong id="percent">0%</strong>
-        <span id="status">Preparing audit…</span>
-      </div>
 
-      <ul class="checks" id="checks"></ul>
+      <section class="reveal hidden" id="reveal" aria-labelledby="result-title" tabindex="-1">
+        <div class="confetti" aria-hidden="true">✦　✧　₦　✦</div>
+        <p class="result-kicker">AUDIT COMPLETE</p>
+        <h2 id="result-title">Dem don carry you go!</h2>
+        <p class="result-line">You get money wey you dey enter link? Abeg, go find work! 😭</p>
+        <p class="kind-note">No be your bank statement we check o — na prank! No financial information was accessed or collected. Happy New Year! 🎉</p>
+        <div class="actions">
+          <button class="button primary" id="share-button" type="button">Prank another friend <span aria-hidden="true">↗</span></button>
+          <button class="button secondary" id="sound-button" type="button" aria-pressed="false">Play audit sound <span aria-hidden="true">♪</span></button>
+        </div>
+        <p class="share-feedback" id="share-feedback" role="status" aria-live="polite"></p>
+      </section>
 
-      <button class="share-button hidden" id="share" type="button">Prank another friend 😭</button>
+      <p class="privacy-note">Just a joke: this page does not connect to your bank or inspect your spending.</p>
+      <noscript><p class="privacy-note">Please enable JavaScript to run the silly audit.</p></noscript>
     </section>
+    <footer>Made for laughs, not financial advice. <span>•</span> Keep it kind.</footer>
   </main>
-  <script src="app.js"></script>
 </body>
 </html>
