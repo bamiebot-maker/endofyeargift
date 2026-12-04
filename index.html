@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>2026 Spending Wisdom Check</title>
+  <meta name="theme-color" content="#090b14">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="shell">
+    <section class="card" id="audit" aria-live="polite">
+      <div class="stamp">OFFICIAL-ISH • 2026</div>
+      <h1>Spending Wisdom Audit</h1>
+      <p class="subtitle">Let’s find out whether your money worked as hard as you did.</p>
+
+      <div class="progress-track" role="progressbar" aria-label="Audit progress" aria-valuemin="0" aria-valuemax="100">
+        <div class="progress-bar" id="progress"></div>
+      </div>
+      <div class="progress-meta">
+        <strong id="percent">0%</strong>
+        <span id="status">Preparing audit…</span>
+      </div>
+
+      <ul class="checks" id="checks"></ul>
+
+      <button class="share-button hidden" id="share" type="button">Prank another friend 😭</button>
+    </section>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>
